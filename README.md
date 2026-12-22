@@ -109,7 +109,7 @@ Este portafolio es estático (Astro) y no envía ningún framework de UI al nave
 | Proyecto | Qué es | Enlace |
 | --- | --- | --- |
 | 🏆 **Comunidad Protegida** | Plataforma de orientación para jóvenes. Primer lugar, Hackatón de Villavicencio 2026. | [gobernacionreto.vercel.app](https://gobernacionreto.vercel.app/) |
-| **Dra. Camila Henao** | Sitio web y panel administrativo para una clínica odontológica. | [Visitar](https://dra-camila-henao-web.vercel.app/) |
+| **Dra. Camila Henao** | Sitio web y panel administrativo para una clínica odontológica. | [Visitar](https://dra-camila-henao.netlify.app/) |
 | **Bioconstructores Asociados** | Sitio web y dashboard administrativo. | [Visitar](https://bcas-iqax.vercel.app/) |
 | **DriveDen** | Aplicación móvil para la gestión de vehículos. | [driveden.online](https://driveden.online/) |
 | **Papelería M&M** | Landing page para un emprendimiento familiar. | [Visitar](https://papeleria-m-m-ten.vercel.app/) |

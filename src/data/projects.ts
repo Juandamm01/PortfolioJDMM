@@ -90,7 +90,7 @@ export const projects: Project[] = [
       en: 'Website and admin panel for a dental clinic. It includes appointment scheduling through Next.js API Routes, with Prisma as the data layer for appointments, patients and panel management.',
     },
     stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'GSAP', 'Prisma', 'PostgreSQL', 'Docker'],
-    url: 'https://dra-camila-henao-web.vercel.app/',
+    url: 'https://dra-camila-henao.netlify.app/',
     preview: camilaHenao,
     paint: { base: '#2f6f6b', shade: '#225450' },
   },
